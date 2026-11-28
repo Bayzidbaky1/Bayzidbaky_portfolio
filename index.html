@@ -4,14 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bayzid Baky | Software Engineer</title>
-<meta name="description" content="Portfolio of Bayzid Baky, software engineer building web apps and cloud projects.">
+<meta name="description" content="Portfolio of Bayzid Baky: Flutter, PHP Laravel, Node and Python software engineer.">
 <meta name="theme-color" content="#dc143c">
+<link rel="canonical" href="https://bayzid-portfolio.onrender.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Bayzid Baky"><meta property="og:title" content="Bayzid Baky | Software Engineer"><meta property="og:description" content="Flutter, PHP Laravel, Node.js and Python developer. Mobile apps, web apps and cloud projects."><meta property="og:url" content="https://bayzid-portfolio.onrender.com/"><meta property="og:image" content="https://bayzid-portfolio.onrender.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bayzid Baky | Software Engineer"><meta name="twitter:description" content="Flutter, PHP Laravel, Node.js and Python developer."><meta name="twitter:image" content="https://bayzid-portfolio.onrender.com/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bayzid Baky","jobTitle":"Software Engineer","url":"https://bayzid-portfolio.onrender.com/","sameAs":["https://github.com/Bayzidbaky1"],"knowsAbout":["Flutter","Dart","PHP","Laravel","Node.js","Python"]}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Mono:wght@400;500&family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#12070a;--bg2:#1d0d12;--tx:#f7edef;--mut:#b99ea4;--c:#dc143c;--c2:#ff4d6d;--ln:#3b1b22;--r:18px;
 --f:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--m:'DM Mono',ui-monospace,Menlo,Consolas,monospace;
@@ -78,14 +82,120 @@ footer{position:relative;z-index:1;text-align:center;padding:30px 5vw 50px;color
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
 @media (max-width:820px){.hero{grid-template-columns:1fr;text-align:center;padding-top:110px}.lead{margin-inline:auto}.cta{justify-content:center}nav ul{display:none}.pic{order:-1;width:min(260px,64vw)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.m u i{width:var(--w)!important}}
+
+/* v2 polish */
+body::before,body::after{content:"";position:fixed;z-index:0;width:55vmax;height:55vmax;border-radius:50%;filter:blur(110px);opacity:.26;pointer-events:none;animation:dr 18s ease-in-out infinite alternate}
+body::before{background:var(--c);top:-20vmax;left:-15vmax}body::after{background:#7a0c26;right:-20vmax;bottom:-25vmax;animation-delay:-9s}
+@keyframes dr{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+#pre{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:var(--bg);animation:out .7s 1.5s forwards}
+#pre div{text-align:center}#pre b{font:800 4rem var(--f);color:var(--c);letter-spacing:-.05em;display:block;animation:pu 1s ease-in-out infinite}
+#pre i{display:block;height:3px;margin:12px auto 0;background:linear-gradient(90deg,var(--c),var(--c2));animation:ld 1.4s ease forwards}
+@keyframes ld{from{width:0}to{width:150px}}@keyframes out{to{opacity:0;visibility:hidden}}
+#cg{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 20%,transparent),transparent 65%);pointer-events:none;z-index:0;opacity:0;transition:opacity .4s}
+@media (hover:none){#cg{display:none}}
+.hero .hi,.hero h1,.hero .role,.hero .lead,.hero .cta{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hero .hi{animation-delay:1.5s}.hero h1{animation-delay:1.6s}.hero .role{animation-delay:1.75s}.hero .lead{animation-delay:1.85s}.hero .cta{animation-delay:1.95s}
+.pic{animation:pop 1.2s 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(40px);filter:blur(10px)}}@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-12deg)}}
+h1 em{transition:color .4s,-webkit-text-stroke-color .4s}h1 em:hover{color:var(--c)}
+h2::before{content:attr(data-n);display:block;font:500 .9rem var(--m);color:var(--c2);letter-spacing:.2em;margin-bottom:8px}
+.card{position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 24%,transparent),transparent 60%)}
+.card:hover::before{opacity:1}
+.grid{counter-reset:p}.p{counter-increment:p}
+.p::after{content:"0" counter(p);position:absolute;top:8px;right:18px;font:800 3.6rem var(--f);color:transparent;-webkit-text-stroke:1px var(--ln);transition:.3s}
+.p:hover::after{-webkit-text-stroke-color:var(--c);transform:translateY(-4px)}
+.grid>.rv:nth-child(2){transition-delay:.12s}.grid>.rv:nth-child(3){transition-delay:.24s}
+.card.d.rv{transition:border-color .3s,transform .15s!important}
+.st{padding:0 5vw}.st .grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.st .card{text-align:center;padding:24px}
+.st b{display:block;font-size:3rem;line-height:1.1;background:linear-gradient(90deg,var(--c),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.st span{color:var(--mut);font:.85rem var(--m)}
+.btn{will-change:transform}
+@media (prefers-reduced-motion:reduce){#pre{display:none}}
+
+/* v3 */
+[hidden]{display:none!important}
+.tl{position:relative;border-left:2px solid var(--ln);margin-left:10px;padding-left:30px;display:grid;gap:22px}
+.ti{position:relative}.ti::before{content:"";position:absolute;left:-39px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 25%,transparent);animation:pu 2.4s ease-in-out infinite}
+.ti time{font:500 .8rem var(--m);color:var(--c2)}.ti h3{margin:4px 0 8px}.ti p{color:var(--mut);margin:0}
+#mb{display:none;background:none;border:1px solid var(--c);color:var(--tx);border-radius:12px;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
+.dock{display:none}
+#ts{position:fixed;left:5vw;right:5vw;bottom:90px;margin:auto;max-width:420px;background:var(--bg2);border:1px solid var(--c);padding:14px 18px;border-radius:14px;z-index:70;opacity:0;transform:translateY(20px);pointer-events:none;transition:.4s;font-size:.9rem;text-align:center}
+#ts.on{opacity:1;transform:none}
+@media (hover:none){.card,.btn{transform:none!important}}
+@media (max-width:820px){
+ #mb{display:grid;place-items:center}#inst{display:none!important}
+ nav{padding:10px 4vw}
+ nav.open ul{display:flex;position:fixed;top:calc(env(safe-area-inset-top,0px) + 66px);left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--ln);padding:6px 6vw 14px}
+ nav.open ul a{display:block;padding:14px 0;font-size:1.1rem;border-bottom:1px solid var(--ln);color:var(--tx)}
+ section{padding:70px 5vw}
+ .hero{min-height:auto;gap:30px;padding-top:96px;padding-bottom:50px}
+ h1{font-size:clamp(2.6rem,15vw,4rem)}
+ .cta .btn{flex:1 1 150px;justify-content:center}
+ .pic .chip{font-size:.7rem;padding:5px 10px}.pic .chip:nth-of-type(1){left:0!important}.pic .chip:nth-of-type(2){right:0!important}
+ body::before,body::after{filter:none;background:radial-gradient(circle,rgba(220,20,60,.45),transparent 65%);opacity:.5}
+ .card{padding:20px}.term pre{font-size:.8rem;padding:14px}.mq div{gap:30px}
+ .tl{padding-left:24px;margin-left:6px}.ti::before{left:-33px}
+ .dock{display:inline-flex;position:fixed;left:0;right:0;margin:auto;width:max-content;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:55;white-space:nowrap}
+ footer{padding-bottom:100px}
+}
+
+/* v4 */
+:root[data-theme=light]{--bg:#fff6f7;--bg2:#ffe9ec;--tx:#2a0a10;--mut:#7a4b55;--ln:#f0c4cb}
+:root[data-theme=dark]{--bg:#12070a;--bg2:#1d0d12;--tx:#f7edef;--mut:#b99ea4;--ln:#3b1b22}
+html[lang=bn]{--f:'Hind Siliguri','Noto Sans Bengali','Segoe UI',system-ui,sans-serif}
+html[lang=bn] h1,html[lang=bn] h2{letter-spacing:0}
+.tools{display:flex;align-items:center;gap:10px}
+.ib{display:grid;place-items:center;min-width:44px;height:44px;padding:0 10px;background:none;border:1px solid var(--c);color:var(--tx);border-radius:12px;font:600 .9rem var(--f);cursor:pointer;transition:.3s}
+.ib:hover{background:var(--c);color:#fff}
+.stage{perspective:1100px}.tb{transform-style:preserve-3d;transition:transform .25s ease-out}
+.pic{perspective:900px;--rad:min(235px,50vw)}
+.orb{position:absolute;inset:0;transform-style:preserve-3d;animation:orb 16s linear infinite;pointer-events:none}
+.orb span{position:absolute;left:50%;top:50%;margin:-14px 0 0 -40px;width:80px;text-align:center;font:500 .75rem var(--m);padding:6px 0;border-radius:999px;background:var(--bg2);border:1px solid var(--c);backface-visibility:hidden;transform:rotateY(calc(var(--i)*60deg)) translateZ(var(--rad))}
+@keyframes orb{from{transform:rotateX(-14deg) rotateY(0)}to{transform:rotateX(-14deg) rotateY(360deg)}}
+.tm{font:500 .8rem var(--m);color:var(--c2)}.mu{color:var(--mut);margin:0}
+.q p{font-size:1.05rem;margin:0 0 16px}.q b{display:block}.q span{color:var(--mut);font:.8rem var(--m)}
+#cf{display:grid;gap:12px;max-width:520px;margin:34px auto 0;text-align:left}
+#cf input,#cf textarea{font:inherit;color:var(--tx);background:var(--bg2);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;width:100%}
+#cf :focus{border-color:var(--c);outline:0}#cf .btn{justify-self:center}
+@media (max-width:820px){.pic{--rad:min(170px,44vw)}.tools{gap:8px}.orb span{font-size:.68rem;width:70px;margin-left:-35px}}
+
+/* v5 */
+.m div{gap:14px;align-items:baseline}.m span{color:var(--mut);text-align:right}
+.p .row{display:flex;align-items:center;gap:16px;margin-top:18px;flex-wrap:wrap}.p .row a.l{margin:0}
+.btn.sm{padding:8px 16px;font-size:.85rem}
+.sub{font-size:1.4rem;margin:56px 0 20px}.gr{display:block}.gr:hover{transform:translateY(-4px)}
+#dg{background:var(--bg2);color:var(--tx);border:1px solid var(--c);border-radius:var(--r);padding:0;max-width:min(560px,92vw);width:100%;box-shadow:0 30px 90px -20px var(--c)}
+#dg::backdrop{background:rgba(0,0,0,.72);backdrop-filter:blur(4px)}
+.db{padding:28px;position:relative}.db .x{position:absolute;top:14px;right:14px;height:38px;min-width:38px}
+.dh{font:800 1.8rem var(--f);letter-spacing:-.02em;margin:0 40px 10px 0;background:linear-gradient(90deg,var(--c),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.db ul{color:var(--mut);padding-left:20px;margin:14px 0}.db .row{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.cb{background:#0b0406;border:1px solid var(--c);border-radius:var(--r);overflow:hidden;box-shadow:0 20px 60px -25px var(--c)}
+.cbh{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid #3b1b22;gap:10px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{font:500 .85rem var(--m);background:none;color:#b99ea4;border:1px solid transparent;border-radius:10px;padding:8px 14px;cursor:pointer}
+.tabs button.on{color:#fff;border-color:var(--c);background:rgba(220,20,60,.18)}
+.cb .ib{color:#f7edef;height:38px}.cb pre{margin:0;padding:20px;overflow-x:auto;font:400 .88rem/1.7 var(--m);color:#f7edef;tab-size:2}
+.cb i{font-style:normal}.cb .k{color:#ff4d6d}.cb .s{color:#f3c969}.cb .c{color:#7d6a70}.cb .n{color:#9ad1ff}.cb .t{color:#ffd0d8}
+.cv{display:none}
+@media print{
+ @page{margin:14mm}
+ body>*:not(#cvp){display:none!important}body::before,body::after{display:none}
+ body{background:#fff!important;color:#111}
+ #cvp{display:block;font:10.5pt/1.5 var(--f);color:#111;background:#fff}
+ #cvp .cvh{display:flex;gap:18px;align-items:center;border-bottom:3px solid #dc143c;padding-bottom:12px;margin-bottom:10px}
+ #cvp img{width:78px;height:78px;border-radius:50%;object-fit:cover}
+ #cvp .cvn{font:800 24pt var(--f)}#cvp .cvr{color:#dc143c;font-weight:600}#cvp .cvc{font-size:9pt;color:#444;word-break:break-all}
+ #cvp h4{margin:14px 0 4px;color:#dc143c;font-size:11pt;text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid #ddd}
+ #cvp .ci{margin:6px 0;break-inside:avoid}#cvp .ci i{color:#666;font-style:normal;font-size:9pt}#cvp p{margin:2px 0}
+}
 </style>
 </head>
 <body>
-<div id="bar"></div><canvas id="net" aria-hidden="true"></canvas>
+<div id="pre"><div><b>B.</b><i></i></div></div><div id="bar"></div><canvas id="net" aria-hidden="true"></canvas><div id="cg"></div>
 <nav>
   <a class="logo" href="#top">bayzid<b>.dev</b></a>
-  <ul><li><a href="#stack">Stack</a></li><li><a href="#work">Projects</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
-  <button class="btn fill" id="inst" type="button">Install app</button>
+  <ul><li><a href="#stack">Stack</a></li><li><a href="#journey">Journey</a></li><li><a href="#work">Projects</a></li><li><a href="#about">About</a></li><li><a href="#app">Get App</a></li><li><a href="#contact">Contact</a></li></ul>
+  <div class="tools"><button class="ib" id="lg" type="button" aria-label="Language">বাং</button><button class="ib" id="th" type="button" aria-label="Theme">☀</button><button class="btn fill" id="inst" type="button">Install app</button><button class="ib" id="mb" type="button" aria-label="Menu">☰</button></div>
 </nav>
 <main id="top">
 <section class="hero">
@@ -93,45 +203,51 @@ footer{position:relative;z-index:1;text-align:center;padding:30px 5vw 50px;color
     <div class="hi">Hello, world. I’m</div>
     <h1>Bayzid<em>Baky</em></h1>
     <div class="role"><span id="ty"></span><i></i></div>
-    <p class="lead">I design, build and ship software, from clean front ends to Node and Python back ends running in the cloud.</p>
-    <div class="cta"><a class="btn fill" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <p class="lead">Flutter mobile apps, Laravel back ends and cloud-deployed Node and Python projects. I turn ideas into software that ships.</p>
+    <div class="cta"><a class="btn fill" href="#work">See my projects</a><a class="btn" href="#app">Get the app</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
-  <div class="pic">
-    <img src="photo.jpg" alt="Portrait of Bayzid Baky in a navy suit" width="380" height="380">
-    <span class="chip" style="top:4%;left:-8%;animation-delay:-1s">JavaScript</span>
-    <span class="chip" style="top:46%;right:-10%;animation-delay:-3s">Python</span>
-    <span class="chip" style="bottom:2%;left:4%;animation-delay:-2s">Node.js</span>
-  </div>
+  <div class="stage"><div class="tb"><div class="pic">
+    <img src="photo.jpg" alt="Portrait of Bayzid Baky in a navy suit" width="380" height="380"><div class="orb" aria-hidden="true"><span style="--i:0">Flutter</span><span style="--i:1">Dart</span><span style="--i:2">Laravel</span><span style="--i:3">PHP</span><span style="--i:4">Node.js</span><span style="--i:5">Python</span></div>
+  </div></div></div>
 </section>
+
+<section class="st"><div class="grid">
+  <div class="card rv"><b data-to="2">2+</b><span>Years in Flutter</span></div>
+  <div class="card rv"><b data-to="12">12+</b><span>Technologies</span></div>
+  <div class="card rv"><b data-to="5">5+</b><span>Live cloud services</span></div>
+</div></section>
 
 <section id="stack">
   <h2 class="rv">My <span>tech stack</span></h2>
   <div class="mq rv"><div id="mq"></div></div>
   <div class="grid">
-    <div class="card rv"><h3>Languages</h3>
-      <div class="m"><div><b>JavaScript</b><span>90%</span></div><u><i data-w="90"></i></u></div>
-      <div class="m"><div><b>Python</b><span>85%</span></div><u><i data-w="85"></i></u></div>
-      <div class="m"><div><b>HTML &amp; CSS</b><span>90%</span></div><u><i data-w="90"></i></u></div>
-      <div class="m"><div><b>SQL</b><span>75%</span></div><u><i data-w="75"></i></u></div>
-      <div class="m"><div><b>Java / C++</b><span>70%</span></div><u><i data-w="70"></i></u></div></div>
-    <div class="card rv"><h3>Frontend &amp; backend</h3>
-      <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Streamlit</span><span>Tailwind</span><span>PWA</span></div>
+    <div class="card rv"><h3>Languages</h3><div class="m"><div><b>Dart (Flutter)</b><span>2 years · Android & iOS apps</span></div></div><div class="m"><div><b>PHP (Laravel)</b><span>Web apps & REST APIs</span></div></div><div class="m"><div><b>JavaScript</b><span>Node.js servers, this site</span></div></div><div class="m"><div><b>Python</b><span>Streamlit cloud app</span></div></div><div class="m"><div><b>SQL</b><span>PostgreSQL · MySQL</span></div></div></div>
+    <div class="card rv"><h3>Mobile &amp; web</h3>
+      <div class="tags"><span>Flutter</span><span>Dart</span><span>Android</span><span>iOS</span><span>Laravel</span><span>PHP</span><span>Blade</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Streamlit</span><span>PWA</span></div>
       <h3 style="margin-top:26px">Data</h3>
-      <div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></div></div>
+      <div class="tags"><span>MySQL</span><span>PostgreSQL</span><span>Firebase</span></div></div>
     <div class="card rv"><h3>Cloud &amp; tooling</h3>
-      <div class="tags"><span>Git &amp; GitHub</span><span>Render</span><span>Docker</span><span>CI/CD</span><span>Linux</span><span>VS Code</span></div>
+      <div class="tags"><span>Git &amp; GitHub</span><span>Render</span><span>CI/CD</span><span>Postman</span><span>VS Code</span><span>Android Studio</span></div>
       <h3 style="margin-top:26px">Core skills</h3>
-      <div class="tags"><span>Data structures</span><span>System design</span><span>Testing</span><span>Clean code</span></div></div>
+      <div class="tags"><span>MVC</span><span>State management</span><span>API design</span><span>Clean code</span></div></div>
   </div>
+</section>
+
+<section id="journey">
+  <h2 class="rv">My <span>journey</span></h2>
+  <div class="tl"><div class="ti rv"><div class="card"><time>2 years</time><h3>Flutter Developer</h3><p>Built cross-platform mobile apps for Android and iOS from a single Dart codebase, connected to REST APIs and cloud back ends.</p><div class="tags"><span>Flutter</span><span>Dart</span><span>Android</span><span>iOS</span></div></div></div><div class="ti rv"><div class="card"><time>Then</time><h3>PHP &amp; Laravel Developer</h3><p>Moved to server-side work: Laravel web applications, MVC architecture, REST APIs and relational databases.</p><div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST</span></div></div></div><div class="ti rv"><div class="card"><time>Now</time><h3>Cloud Computing &amp; Full-stack</h3><p>Deploying Node.js and Python projects to the cloud with databases, auto-deploy from GitHub and tested, production-style setups.</p><div class="tags"><span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Render</span></div></div></div></div>
 </section>
 
 <section id="work">
   <h2 class="rv">Things I’ve <span>built</span></h2>
-  <div class="grid">
-    <article class="card p rv"><h3>Ceramics Shop</h3><p>A Node.js storefront with a health-check endpoint, deployed to the cloud with auto-deploy from GitHub.</p><div class="tags"><span>Node.js</span><span>Render</span><span>REST</span></div><a class="l" href="https://github.com/Bayzidbaky1/ceramics-shop" target="_blank" rel="noopener">View code →</a></article>
-    <article class="card p rv"><h3>Cloud Computing App</h3><p>An interactive Python dashboard built with Streamlit and hosted on Render’s free tier.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Cloud</span></div><a class="l" href="https://github.com/Bayzidbaky1/Cloud-Computing" target="_blank" rel="noopener">View code →</a></article>
-    <article class="card p rv"><h3>Render Demo App</h3><p>A small Node.js app used to practise continuous deployment: every push to main goes live.</p><div class="tags"><span>Node.js</span><span>CI/CD</span><span>Git</span></div><a class="l" href="https://github.com/Bayzidbaky1/render-demo-app" target="_blank" rel="noopener">View code →</a></article>
-  </div>
+  <div class="grid"><article class="card p rv"><h3>Ceramics Shop</h3><p>“Clay and Thread”, a Saturday-drops ceramics store with a Node.js server and PostgreSQL database, plus an oversell test and a one-click Render Blueprint.</p><div class="tags"><span>Node.js</span><span>PostgreSQL</span><span>Render</span></div><div class="row"><button class="btn sm" type="button" data-pj="0">Details</button><a class="l" href="https://github.com/Bayzidbaky1/ceramics-shop" target="_blank" rel="noopener">View code →</a></div></article><article class="card p rv"><h3>Cloud Computing App</h3><p>A Python Streamlit app built for a cloud computing class and hosted on Render’s free tier.</p><div class="tags"><span>Python</span><span>Streamlit</span><span>Cloud</span></div><div class="row"><button class="btn sm" type="button" data-pj="1">Details</button><a class="l" href="https://github.com/Bayzidbaky1/Cloud-Computing" target="_blank" rel="noopener">View code →</a></div></article><article class="card p rv"><h3>Render Demo App</h3><p>Cloud computing assignment 2: a demo app that creates a database on Render and connects to it, deployed on every push.</p><div class="tags"><span>Node.js</span><span>Database</span><span>CI/CD</span></div><div class="row"><button class="btn sm" type="button" data-pj="2">Details</button><a class="l" href="https://github.com/Bayzidbaky1/render-demo-app" target="_blank" rel="noopener">View code →</a></div></article><article class="card p rv"><h3>This Portfolio</h3><p>A fast, installable portfolio that works offline, in English and Bangla, on any screen.</p><div class="tags"><span>PWA</span><span>JavaScript</span><span>Render</span></div><div class="row"><button class="btn sm" type="button" data-pj="3">Details</button><a class="l" href="https://github.com/Bayzidbaky1/Bayzidbaky_portfolio" target="_blank" rel="noopener">View code →</a></div></article></div>
+  <div id="ghs" hidden><h3 class="sub rv">Live from GitHub</h3><div class="grid" id="gh"></div></div>
+</section>
+
+<section id="code">
+  <h2 class="rv">Code I <span>write</span></h2>
+  <div class="cb rv"><div class="cbh"><div class="tabs"><button type="button" class="on" data-sn="Flutter">Flutter</button><button type="button" data-sn="Laravel">Laravel</button><button type="button" data-sn="Node.js">Node.js</button></div><button class="ib" id="cp" type="button">Copy</button></div><pre><code id="cd"></code></pre></div>
+  <p class="mu rv" style="margin-top:14px">Illustrative snippets in the style I write.</p>
 </section>
 
 <section id="about">
@@ -139,27 +255,47 @@ footer{position:relative;z-index:1;text-align:center;padding:30px 5vw 50px;color
   <div class="term rv"><header><i></i><i></i><i></i></header><pre id="tm" aria-label="About Bayzid Baky"></pre></div>
 </section>
 
+<section id="edu" hidden><h2 class="rv"><span>Education</span></h2><div class="grid" id="eg"></div></section>
+<section id="cert" hidden><h2 class="rv"><span>Certificates</span></h2><div class="grid" id="cg2"></div></section>
+<section id="tst" hidden><h2 class="rv">What people <span>say</span></h2><div class="grid" id="tg"></div></section>
+
+<section id="app">
+  <h2 class="rv">Get the <span>app</span></h2>
+  <div class="grid">
+    <div class="card rv"><h3>Android</h3><p style="color:var(--mut);margin:0 0 18px">Install this portfolio as a real app on your home screen. It works offline too.</p><div class="cta"><button class="btn fill" type="button" data-install>Install app</button><a class="btn" id="apk" href="bayzid-portfolio.apk" download hidden>Download APK</a></div></div>
+    <div class="card rv"><h3>iPhone &amp; iPad</h3><ol style="color:var(--mut);margin:0;padding-left:20px"><li>Open this site in Safari</li><li>Tap the Share button</li><li>Choose “Add to Home Screen”</li></ol></div>
+    <div class="card rv"><h3>Desktop</h3><p style="color:var(--mut);margin:0 0 18px">Use Chrome or Edge and install it from the address bar, or tap the button.</p><button class="btn fill" type="button" data-install>Install app</button></div>
+  </div>
+</section>
+
 <section id="contact" class="ct">
   <h2 class="rv">Let’s build <span>something</span></h2>
   <p class="rv">Have a project, an internship or a job in mind? Message me on GitHub and I’ll reply.</p>
-  <div class="soc rv"><a class="btn fill" href="https://github.com/Bayzidbaky1" target="_blank" rel="noopener">GitHub profile</a><a class="btn" href="https://github.com/Bayzidbaky1?tab=repositories" target="_blank" rel="noopener">All repositories</a></div>
+  <div class="soc rv"><a class="btn fill" href="https://github.com/Bayzidbaky1" target="_blank" rel="noopener">GitHub profile</a><a class="btn" href="https://github.com/Bayzidbaky1?tab=repositories" target="_blank" rel="noopener">All repositories</a><button class="btn" id="cvb" type="button">Download CV</button><a class="btn" id="em" hidden>Email me</a><a class="btn" id="li" target="_blank" rel="noopener" hidden>LinkedIn</a></div>
+  <form id="cf" hidden><input name="n" required placeholder="Your name" autocomplete="name"><input name="e" type="email" required placeholder="Your email" autocomplete="email"><textarea name="m" required rows="4" placeholder="Your message"></textarea><button class="btn fill" type="submit">Send message</button></form>
 </section>
 </main>
 <footer>© <span id="yr"></span> Bayzid Baky. On iPhone: Share → Add to Home Screen. On Android or desktop: tap Install app.</footer>
 
+<a class="dock btn fill" href="#app">Get the app</a><div id="ts" role="status"></div><dialog id="dg"></dialog><div id="cvp" class="cv"></div>
+<script>/* EDIT ME: fill these in and the sections appear automatically */
+window.CFG={email:"",linkedin:"",
+education:[/* {t:"Degree name",s:"Institute",y:"2018 - 2022"} */],
+certs:[/* {t:"Certificate name",s:"Issuer",y:"2023"} */],
+reviews:[/* {q:"Real feedback text",n:"Name",r:"Role, Company"} */]};</script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('#yr').textContent=new Date().getFullYear();
 // typed roles
-const R=['Software Engineer','Full-stack Developer','Cloud & Backend Builder','Problem Solver'];let ri=0,ci=0,del=false;
+const RE=['Software Engineer','Flutter Developer','PHP & Laravel Developer','Cloud & Backend Builder'],RB=['সফটওয়্যার ইঞ্জিনিয়ার','ফ্লাটার ডেভেলপার','পিএইচপি ও লারাভেল ডেভেলপার','ক্লাউড ও ব্যাকএন্ড বিল্ডার'];let R=RE;let ri=0,ci=0,del=false;
 (function t(){const w=R[ri],e=$('#ty');e.textContent=w.slice(0,ci);
  if(rm){e.textContent=R[0];return}
  if(!del&&ci++===w.length){del=true;return setTimeout(t,1400)}
  if(del&&--ci===0){del=false;ri=(ri+1)%R.length}
  setTimeout(t,del?35:80)})();
 // marquee
-const L=['JavaScript','Python','Node.js','React','SQL','Java','C++','Docker','Git','Linux','HTML','CSS'];
+const L=['Flutter','Dart','PHP','Laravel','JavaScript','Python','Node.js','MySQL','PostgreSQL','Git','Render','REST'];
 $('#mq').innerHTML=[...L,...L].map(x=>'<span>'+x+'</span>').join('');
 // scroll bar
 addEventListener('scroll',()=>{$('#bar').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%'},{passive:true});
@@ -187,10 +323,112 @@ addEventListener('resize',rs);addEventListener('pointermove',e=>{mx=e.clientX;my
   for(const b of P){const dx=a.x-b.x,dy=a.y-b.y,q=dx*dx+dy*dy;if(q<14000){x.strokeStyle='rgba(220,20,60,'+(.22*(1-q/14000))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
   const ex=a.x-mx,ey=a.y-my,eq=ex*ex+ey*ey;if(eq<25000){x.strokeStyle='rgba(255,77,109,'+(.6*(1-eq/25000))+')';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(mx,my);x.stroke()}}
  if(!rm)requestAnimationFrame(d)})();
+// v2 polish
+document.querySelectorAll('h2').forEach((e,i)=>e.dataset.n='0'+(i+1)+' /');
+const q=$('.mq').cloneNode(true);q.classList.remove('rv');q.firstChild.removeAttribute('id');q.firstChild.style.animationDirection='reverse';q.firstChild.style.animationDuration='36s';$('.mq').style.marginBottom='0';q.style.borderTop='0';$('.mq').after(q);
+const g=$('#cg');addEventListener('pointermove',e=>{g.style.opacity=1;g.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'});
+document.querySelectorAll('.card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')});
+ c.addEventListener('transitionend',e=>{if(e.propertyName==='opacity')c.classList.add('d')})});
+document.querySelectorAll('.btn').forEach(b=>{if(rm)return;b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});b.addEventListener('pointerleave',()=>b.style.transform='')});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to;let s=0;(function f(){s++;el.textContent=Math.round(to*s/40)+'+';if(s<40)requestAnimationFrame(f)})();co.unobserve(el)}));
+document.querySelectorAll('[data-to]').forEach(b=>co.observe(b));
+// v4: theme, language, config sections, 3D
+const HE=document.documentElement,CF=window.CFG||{};let lg='en',th=null;
+try{th=localStorage.getItem('th');lg=localStorage.getItem('lg')||'en'}catch(e){}
+function setTh(t){HE.dataset.theme=t;$('#th').textContent=t==='light'?'☾':'☀';try{localStorage.setItem('th',t)}catch(e){}}
+setTh(th||(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'));
+$('#th').onclick=()=>setTh(HE.dataset.theme==='light'?'dark':'light');
+const X=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const fill=(g,s,a,f)=>{if(!a||!a.length)return;$(g).innerHTML=a.map(f).join('');$(s).hidden=false};
+fill('#eg','#edu',CF.education,o=>`<div class="card rv"><time class="tm">${X(o.y||'')}</time><h3>${X(o.t)}</h3><p class="mu">${X(o.s||'')}</p></div>`);
+fill('#cg2','#cert',CF.certs,o=>`<div class="card rv"><time class="tm">${X(o.y||'')}</time><h3>${X(o.t)}</h3><p class="mu">${X(o.s||'')}</p></div>`);
+fill('#tg','#tst',CF.reviews,o=>`<div class="card rv q"><p>“${X(o.q)}”</p><b>${X(o.n)}</b><span>${X(o.r||'')}</span></div>`);
+if(CF.email){$('#em').href='mailto:'+CF.email;$('#em').hidden=false;$('#cf').hidden=false}
+if(CF.linkedin){$('#li').href=CF.linkedin;$('#li').hidden=false}
+$('#cf').onsubmit=e=>{e.preventDefault();const f=e.target;location.href='mailto:'+CF.email+'?subject='+encodeURIComponent('Portfolio message from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')')};
+const D={'Stack':'স্ট্যাক','Journey':'যাত্রা','Projects':'প্রজেক্ট','About':'পরিচিতি','Get App':'অ্যাপ','Contact':'যোগাযোগ','Install app':'অ্যাপ ইনস্টল করো','Hello, world. I’m':'হ্যালো, আমি','See my projects':'আমার প্রজেক্ট দেখো','Get the app':'অ্যাপ ডাউনলোড','Get in touch':'যোগাযোগ করো','My':'আমার','tech stack':'টেক স্ট্যাক','journey':'যাত্রা','Things I’ve':'আমার তৈরি','built':'প্রজেক্ট','A bit':'আমার','about me':'সম্পর্কে','Get the':'অ্যাপ','app':'ডাউনলোড','Let’s build':'চলো বানাই','something':'নতুন কিছু','Years in Flutter':'বছর ফ্লাটারে','Technologies':'টেকনোলজি','Live cloud services':'লাইভ ক্লাউড সার্ভিস','Languages':'ভাষা','Mobile & web':'মোবাইল ও ওয়েব','Data':'ডেটা','Cloud & tooling':'ক্লাউড ও টুলস','Core skills':'মূল দক্ষতা','Flutter Developer':'ফ্লাটার ডেভেলপার','PHP & Laravel Developer':'পিএইচপি ও লারাভেল ডেভেলপার','Cloud Computing & Full-stack':'ক্লাউড কম্পিউটিং ও ফুল-স্ট্যাক','2 years':'২ বছর','Then':'এরপর','Now':'এখন','View code →':'কোড দেখো →','All repositories →':'সব রিপোজিটরি →','All repositories':'সব রিপোজিটরি','More on GitHub':'GitHub-এ আরও','Desktop':'ডেস্কটপ','GitHub profile':'GitHub প্রোফাইল','Open this site in Safari':'এই সাইট Safari-তে খোলো','Tap the Share button':'Share বাটনে চাপ দাও','Choose “Add to Home Screen”':'“Add to Home Screen” বেছে নাও','Download APK':'APK ডাউনলোড','Education':'শিক্ষা','Certificates':'সার্টিফিকেট','What people':'মানুষ যা','say':'বলে','Send message':'মেসেজ পাঠাও','Email me':'ইমেইল করো'};
+Object.assign(D,{'Code I':'আমার লেখা','write':'কোড','Details':'বিস্তারিত','Live from GitHub':'GitHub থেকে লাইভ','Download CV':'CV ডাউনলোড','2 years · Android & iOS apps':'২ বছর · Android ও iOS অ্যাপ','Web apps & REST APIs':'ওয়েব অ্যাপ ও REST API','Node.js servers, this site':'Node.js সার্ভার, এই সাইট','Streamlit cloud app':'Streamlit ক্লাউড অ্যাপ'});
+const PX={'Flutter mobile apps, Lara':'ফ্লাটার মোবাইল অ্যাপ, লারাভেল ব্যাকএন্ড আর ক্লাউডে ডেপ্লয় করা Node ও Python প্রজেক্ট। আমি আইডিয়াকে এমন সফটওয়্যারে বদলাই যা সত্যিই চালু হয়।','Built cross-platform':'একটি Dart কোডবেস থেকে Android ও iOS-এর জন্য ক্রস-প্ল্যাটফর্ম মোবাইল অ্যাপ বানিয়েছি, REST API ও ক্লাউড ব্যাকএন্ডের সাথে যুক্ত করে।','Moved to server-side':'সার্ভার-সাইডে গেছি: Laravel ওয়েব অ্যাপ্লিকেশন, MVC আর্কিটেকচার, REST API ও রিলেশনাল ডেটাবেস।','Deploying Node.js':'Node.js ও Python প্রজেক্ট ডেটাবেসসহ ক্লাউডে ডেপ্লয় করছি, GitHub থেকে অটো-ডেপ্লয় ও প্রোডাকশন-স্টাইল টেস্টসহ।','“Clay and Thread”':'“Clay and Thread”, Node.js সার্ভার ও PostgreSQL ডেটাবেসের একটি সিরামিক্স স্টোর, সাথে oversell টেস্ট ও এক-ক্লিক Render Blueprint।','A Python Streamlit':'ক্লাউড কম্পিউটিং ক্লাসের জন্য বানানো Python Streamlit অ্যাপ, Render-এর ফ্রি টিয়ারে হোস্ট করা।','Cloud computing assignment':'ক্লাউড কম্পিউটিং অ্যাসাইনমেন্ট ২: Render-এ ডেটাবেস তৈরি করে তার সাথে কানেক্ট করা একটি ডেমো অ্যাপ।','Flutter apps, Laravel projects':'Flutter অ্যাপ, Laravel প্রজেক্ট আর এক্সপেরিমেন্ট। আমার সব পাবলিশ করা কাজ এখানে দেখো।','Install this portfolio':'এই পোর্টফোলিওকে হোমস্ক্রিনে আসল অ্যাপের মতো ইনস্টল করো। অফলাইনেও চলে।','Use Chrome or Edge':'Chrome বা Edge-এ অ্যাড্রেস বার থেকে ইনস্টল করো, অথবা বাটনে চাপ দাও।','Have a project':'কোনো প্রজেক্ট, ইন্টার্নশিপ বা চাকরির কথা ভাবছো? মেসেজ দাও, আমি উত্তর দেবো।','Bayzid Baky. On iPhone':'Bayzid Baky। iPhone-এ: Share → Add to Home Screen। Android বা ডেস্কটপে: Install app চাপো।'};
+Object.assign(PX,{"A fast, installable":"ফোন, ট্যাবলেট ও ডেস্কটপে চলা দ্রুত, অফলাইনে ও ইনস্টল করা যায় এমন পোর্টফোলিও।","Illustrative snippets":"আমার লেখার ধরনের উদাহরণ কোড।"});
+function tr(){const bn=lg==='bn';HE.lang=bn?'bn':'en';$('#lg').textContent=bn?'EN':'বাং';R=bn?RB:RE;ci=0;del=false;
+ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)||!n.nodeValue.trim()||n.parentNode.closest('#ty,#tm,[data-to],#yr')?2:1});
+ for(let n;n=w.nextNode();){if(n.__o===undefined)n.__o=n.nodeValue;const o=n.__o,t=o.trim(),k=bn&&!D[t]?Object.keys(PX).find(k=>t.startsWith(k)):0,r=bn?D[t]||(k&&PX[k]):0;n.nodeValue=r?o.replace(t,r):o}}
+$('#lg').onclick=()=>{lg=lg==='bn'?'en':'bn';try{localStorage.setItem('lg',lg)}catch(e){}tr()};
+tr();document.querySelectorAll('.rv:not(.on)').forEach(e=>io.observe(e));
+const tb=$('.tb'),hr=$('.hero');hr.addEventListener('pointermove',e=>{if(rm||e.pointerType==='touch')return;tb.style.transform='rotateY('+((e.clientX/innerWidth-.5)*24)+'deg) rotateX('+(-(e.clientY/innerHeight-.5)*20)+'deg)'});
+hr.addEventListener('pointerleave',()=>tb.style.transform='');
+// v5: details, github, code, cv
+const PJ=[
+{t:'Ceramics Shop',g:'Sell limited Saturday drops without ever selling more pieces than exist, even when many buyers click at once.',d:['Node.js server with a health-check endpoint','PostgreSQL schema and an import script to load the catalogue','Admin key to manage stock','A concurrency test that proves orders never oversell','Render Blueprint (render.yaml) for one-click deploy'],s:['Node.js','PostgreSQL','Render'],c:'ceramics-shop',l:[['Live site','https://ceramics-shop-z7rt.onrender.com']]},
+{t:'Cloud Computing App',g:'Package and host a Python app in the cloud for a class assignment.',d:['Python app (app.py) with a requirements file','Streamlit server started on the port Render assigns','Auto-deploy from GitHub on every commit'],s:['Python','Streamlit','Render'],c:'Cloud-Computing',l:[['Live site','https://cloud-computing-app-9yp5.onrender.com']]},
+{t:'Render Demo App',g:'Cloud computing assignment 2: create a database on Render and connect a web app to it.',d:['Node.js web service deployed from GitHub','Database created and connected through Render','Two live services deploy from this one repo'],s:['Node.js','Database','CI/CD'],c:'render-demo-app',l:[['Live site','https://render-demo-app-v8bf.onrender.com'],['Todo app','https://cloude-todo-app.onrender.com']]},
+{t:'This Portfolio',g:'A fast, installable portfolio that works on phones, tablets and desktops.',d:['Installable PWA with offline support','English and Bangla, dark and light themes','3D hero, particle background and scroll animations','Repository list loaded live from the GitHub API','Printable CV generated from the page content'],s:['HTML','CSS','JavaScript','PWA'],c:'Bayzidbaky_portfolio',l:[['Live site','https://bayzid-portfolio.onrender.com']]}];
+const dg=$('#dg'),li=a=>a.map(i=>'<li>'+X(i)+'</li>').join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pj]');if(!b)return;const p=PJ[b.dataset.pj];
+ dg.innerHTML=`<div class="db"><button class="ib x" id="dx" type="button" aria-label="Close">✕</button><div class="dh">${X(p.t)}</div><p class="mu">${X(p.g)}</p><ul>${li(p.d)}</ul><div class="tags">${p.s.map(s=>'<span>'+X(s)+'</span>').join('')}</div><div class="row"><a class="btn fill" href="https://github.com/Bayzidbaky1/${p.c}" target="_blank" rel="noopener">View code</a>${p.l.map(([a,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${X(a)}</a>`).join('')}</div></div>`;dg.showModal()});
+dg.addEventListener('click',e=>{if(e.target===dg||e.target.id==='dx')dg.close()});
+fetch('https://api.github.com/users/Bayzidbaky1/repos?sort=updated&per_page=30').then(r=>r.ok?r.json():[]).then(a=>{a=a.filter(r=>!r.fork).slice(0,9);if(!a.length)return;
+ $('#gh').innerHTML=a.map(r=>`<a class="card gr rv" href="${X(r.html_url)}" target="_blank" rel="noopener"><h3>${X(r.name)}</h3><p class="mu">${X(r.description||'No description yet')}</p><div class="tags">${r.language?'<span>'+X(r.language)+'</span>':''}<span>★ ${+r.stargazers_count}</span><span>${new Date(r.pushed_at).toLocaleDateString()}</span></div></a>`).join('');
+ $('#ghs').hidden=false;document.querySelectorAll('.rv:not(.on)').forEach(e=>io.observe(e))}).catch(()=>{});
+const SN={Flutter:`class ProjectCard extends StatelessWidget {
+  const ProjectCard({super.key, required this.title});
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 300),
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        color: const Color(0xFFDC143C),
+        borderRadius: BorderRadius.circular(18),
+      ),
+      child: Text(title),
+    );
+  }
+}`,Laravel:`Route::get('/api/projects', function () {
+    return Project::query()
+        ->where('published', true)
+        ->latest()
+        ->get(['id', 'title', 'stack']);
+});
+
+Route::post('/api/orders', [OrderController::class, 'store'])
+    ->middleware('auth:sanctum');`,'Node.js':`app.post('/orders', async (req, res) => {
+  const { itemId } = req.body;
+  // Atomic update: stock can never go below zero
+  const { rowCount } = await db.query(
+    'UPDATE items SET stock = stock - 1 WHERE id = $1 AND stock > 0',
+    [itemId]
+  );
+  res.status(rowCount ? 200 : 409).json({ ok: rowCount === 1 });
+});`};
+const RX=/(\/\/.*)|('(?:[^'\\]|\\.)*')|\b(class|extends|return|const|final|new|async|await|function|override|required|true|false|where|if)\b|\b(\d+)\b|\b([A-Z]\w+)\b/g;
+let cur='Flutter';
+function showSn(k){cur=k;$('#cd').innerHTML=X(SN[k]).replace(RX,(m,c,s,kw,n,t)=>c?'<i class="c">'+c+'</i>':s?'<i class="s">'+s+'</i>':kw?'<i class="k">'+kw+'</i>':n?'<i class="n">'+n+'</i>':'<i class="t">'+t+'</i>');
+ document.querySelectorAll('[data-sn]').forEach(b=>b.classList.toggle('on',b.dataset.sn===k))}
+document.querySelectorAll('[data-sn]').forEach(b=>b.onclick=()=>showSn(b.dataset.sn));showSn('Flutter');
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(SN[cur]);toast('Code copied.')}catch(e){toast('Select the code and copy it.')}};
+$('#cvb').onclick=()=>{const g=s=>[...document.querySelectorAll(s)],tx=(e,s)=>X(e.querySelector(s).textContent),
+ it=(a,b,c)=>`<div class="ci"><b>${a}</b> <i>${b}</i><p>${c}</p></div>`;
+ const sk=[...new Set(g('#stack .tags span').map(e=>e.textContent))].map(X).join(' · '),
+ jr=g('.ti').map(e=>it(tx(e,'h3'),tx(e,'time'),tx(e,'p'))).join(''),
+ pr=g('#work .p').map(e=>it(tx(e,'h3'),'',tx(e,'p'))).join(''),
+ ed=(CF.education||[]).map(o=>it(X(o.t),X(o.y||''),X(o.s||''))).join(''),
+ ce=(CF.certs||[]).map(o=>it(X(o.t),X(o.y||''),X(o.s||''))).join(''),
+ ct=[CF.email,CF.linkedin,'github.com/Bayzidbaky1','bayzid-portfolio.onrender.com'].filter(Boolean).map(X).join(' · ');
+ $('#cvp').innerHTML=`<div class="cvh"><img src="${$('.pic img').src}" alt=""><div><div class="cvn">Bayzid Baky</div><div class="cvr">${X($('.role').textContent.replace(/\s+$/,'')||'Software Engineer')}</div><div class="cvc">${ct}</div></div></div><p>${X($('.lead').textContent)}</p><h4>Skills</h4><p>${sk}</p><h4>Experience</h4>${jr}<h4>Projects</h4>${pr}${ed?'<h4>Education</h4>'+ed:''}${ce?'<h4>Certificates</h4>'+ce:''}`;
+ setTimeout(()=>print(),50)};
 // install + service worker
-let dp;const ib=$('#inst');
+let dp;const ib=$('#inst'),ios=/iphone|ipad|ipod/i.test(navigator.userAgent),ts=$('#ts'),nv=$('nav');
+function toast(m){ts.textContent=m;ts.classList.add('on');setTimeout(()=>ts.classList.remove('on'),5000)}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;ib.style.display='inline-flex'});
-ib.addEventListener('click',async()=>{if(!dp)return;dp.prompt();await dp.userChoice;dp=null;ib.style.display='none'});
+document.querySelectorAll('#inst,[data-install]').forEach(b=>b.addEventListener('click',async()=>{
+ if(dp){dp.prompt();await dp.userChoice;dp=null;ib.style.display='none';return}
+ if(matchMedia('(display-mode:standalone)').matches)return toast('The app is already installed.');
+ toast(ios?'On iPhone: tap Share, then Add to Home Screen.':'Open your browser menu and choose Install app or Add to Home Screen.')}));
+fetch('bayzid-portfolio.apk',{method:'HEAD'}).then(r=>{if(r.ok&&!(r.headers.get('content-type')||'').includes('html'))$('#apk').hidden=false}).catch(()=>{});
+$('#mb').onclick=()=>nv.classList.toggle('open');document.querySelectorAll('nav ul a').forEach(a=>a.onclick=()=>nv.classList.remove('open'));
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 })();
 </script>
